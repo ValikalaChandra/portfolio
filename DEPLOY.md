@@ -1,73 +1,65 @@
 # Deploy to GitHub Pages
 
-Your portfolio is already a **git repo** with a deploy workflow. You only need to log in to GitHub once, then run one script.
+**GitHub account:** [Sudesh-chandra](https://github.com/Sudesh-chandra)  
+**Live URL (after deploy):** https://Sudesh-chandra.github.io/portfolio/
 
-## Quick deploy (~3 minutes)
+---
 
-### 1. Install GitHub CLI (if needed)
+## Deploy in 3 steps
 
-```bash
-brew install gh
-```
-
-Or download from https://cli.github.com/
-
-### 2. Log in to GitHub
+### 1. Log in to GitHub CLI
 
 ```bash
+brew install gh   # if needed
 gh auth login
 ```
 
-Choose: **GitHub.com** → **HTTPS** → authenticate in browser.
+Sign in as **Sudesh-chandra** (GitHub.com → HTTPS → browser).
 
-### 3. Deploy
+### 2. Run deploy script
 
 ```bash
 cd /Users/valikala.chandra/Desktop/resume/portfolio-website
 ./deploy-github-pages.sh
 ```
 
-This creates a public repo named **`portfolio`**, pushes your site, and enables GitHub Pages.
+This creates the repo **https://github.com/Sudesh-chandra/portfolio** and pushes your site.
 
-### 4. Your live URL
+### 3. Enable Pages (first time only)
 
-After the Actions workflow finishes (~1–2 minutes):
+Open: https://github.com/Sudesh-chandra/portfolio/settings/pages  
 
-```
-https://YOUR_GITHUB_USERNAME.github.io/portfolio/
-```
+Set **Build and deployment → Source** to **GitHub Actions**.
 
-Check status:
+Wait ~1–2 minutes. Your portfolio will be at:
 
-```bash
-gh run list --repo YOUR_GITHUB_USERNAME/portfolio
-```
+### https://Sudesh-chandra.github.io/portfolio/
 
 ---
 
-## Manual deploy (no `gh` CLI)
+## Manual push (without `gh`)
 
-1. Create a new repo on https://github.com/new named **`portfolio`** (public, no README).
-2. Run:
+1. Create repo: https://github.com/new  
+   - Name: `portfolio`  
+   - Public  
+   - Do **not** add README  
+
+2. Push:
 
 ```bash
 cd /Users/valikala.chandra/Desktop/resume/portfolio-website
-git remote add origin https://github.com/YOUR_USERNAME/portfolio.git
+git remote add origin https://github.com/Sudesh-chandra/portfolio.git
 git push -u origin main
 ```
 
-3. On GitHub: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
-4. Re-run the workflow under **Actions** tab if needed.
+3. Enable **GitHub Actions** as the Pages source (link above).
 
 ---
 
-## Update the site later
+## Update later
 
 ```bash
-cd /Users/valikala.chandra/Desktop/resume/portfolio-website
-# edit files, then:
-git add -A && git commit -m "Update portfolio"
-git push
+git add -A && git commit -m "Update portfolio" && git push
 ```
 
-GitHub Actions redeploys automatically on every push to `main`.
+Every push to `main` redeploys automatically.

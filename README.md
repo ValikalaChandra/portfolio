@@ -45,4 +45,5 @@ portfolio-website/
 
 See **[DEPLOY.md](./DEPLOY.md)** — run `./deploy-github-pages.sh` after `gh auth login`.
 
-Live URL: `https://YOUR_USERNAME.github.io/portfolio/`
+Live URL: **https://Sudesh-chandra.github.io/portfolio/**  
+GitHub: **https://github.com/Sudesh-chandra/portfolio**
