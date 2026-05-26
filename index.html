@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Valikala Sudesh Chandra — Data Scientist & AI/ML Engineer. Production ML, GenAI agents, 40L+ impact. AWS & Azure certified. Open to roles." />
+  <meta property="og:title" content="Valikala Sudesh Chandra | AI/ML Portfolio" />
+  <meta property="og:description" content="I ship production ML, GenAI & data systems with measurable ROI — 89% model accuracy, 28% CTR lift, IEEE published." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <title>Valikala Sudesh Chandra | AI/ML Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700&family=Press+Start+2P&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <!-- Level progress (Pac-Man theme) -->
+  <aside class="level-rail" id="levelRail" aria-label="Section progress">
+    <span class="level-rail-title">LEVELS</span>
+    <div class="level-rail-track">
+      <div class="level-rail-pac" aria-hidden="true"></div>
+      <ol class="level-rail-list">
+      <li><a href="#about" data-level="about" title="About"><span>1</span></a></li>
+      <li><a href="#experience" data-level="experience" title="Experience"><span>2</span></a></li>
+      <li><a href="#projects" data-level="projects" title="Projects"><span>3</span></a></li>
+      <li><a href="#skills" data-level="skills" title="Skills"><span>4</span></a></li>
+      <li><a href="#education" data-level="education" title="Education"><span>5</span></a></li>
+      <li><a href="#contact" data-level="contact" title="Contact"><span>6</span></a></li>
+      </ol>
+    </div>
+  </aside>
+
+  <!-- Floating hire CTA -->
+  <div class="fab-group" id="fabGroup">
+    <button type="button" class="fab fab-pitch" id="pitchBtn" aria-label="Open elevator pitch">
+      <i class="fa-solid fa-bolt"></i>
+    </button>
+    <a href="mailto:valikalaisro@gmail.com?subject=Opportunity%20%E2%80%94%20Valikala%20Sudesh%20Chandra&body=Hi%20Sudesh%2C%0A%0AI%20came%20across%20your%20portfolio%20and%20would%20like%20to%20connect%20about%20..." class="fab fab-primary" aria-label="Email me">
+      <i class="fa-solid fa-envelope"></i>
+    </a>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Elevator pitch modal -->
+  <dialog class="pitch-modal" id="pitchModal" aria-labelledby="pitchModalTitle">
+    <div class="pitch-modal-inner">
+      <button type="button" class="pitch-modal-close" id="pitchModalClose" aria-label="Close">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <p class="pitch-modal-tag">60-SECOND PITCH</p>
+      <h2 id="pitchModalTitle">Hey — I'm Sudesh</h2>
+      <p class="pitch-modal-body">
+        I'm a <strong>Data Scientist &amp; AI/ML Engineer</strong> who takes ideas from notebook to production — 
+        <strong>GenAI agents</strong>, <strong>computer vision</strong>, <strong>NLP pipelines</strong>, and <strong>scaled data platforms</strong> on AWS, Azure &amp; Databricks.
+      </p>
+      <p class="pitch-modal-body">
+        I've delivered <strong>89% predictive accuracy</strong>, <strong>28% CTR lift</strong>, <strong>70% faster research workflows</strong>, and <strong>₹40L+ annual savings</strong> across AdTech, manufacturing, aerospace &amp; healthcare — with an <strong>IEEE publication</strong> and <strong>9.5 CGPA</strong> from VIT-AP (AIML).
+      </p>
+      <p class="pitch-modal-body">
+        I thrive in startup-paced teams: ship fast, measure everything, and communicate impact to technical &amp; business stakeholders.
+      </p>
+      <div class="pitch-modal-actions">
+        <button type="button" class="btn btn-primary" id="copyEmailBtn">
+          <i class="fa-solid fa-copy"></i> Copy Email
+        </button>
+        <a href="https://linkedin.com/in/vsudeshchandra" target="_blank" rel="noopener" class="btn btn-outline">
+          <i class="fa-brands fa-linkedin-in"></i> LinkedIn
+        </a>
+        <a href="assets/VALIKALA_SUDESH_DS_1PAGE.pdf" class="btn btn-outline site-resume" download="VALIKALA_SUDESH_DS_1PAGE.pdf" target="_blank" rel="noopener">
+          <i class="fa-solid fa-file-pdf"></i> Resume PDF
+        </a>
+      </div>
+    </div>
+  </dialog>
+
+  <nav class="nav" id="nav">
+    <a href="#home" class="nav-logo">VSC</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#value">Why Me</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact" class="nav-cta">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="hero-inner">
+        <p class="hero-eyebrow reveal">
+          <i class="fa-solid fa-circle"></i> Open to opportunities · Bengaluru &amp; Remote
+        </p>
+        <h1 class="hero-title reveal">
+          <span class="hero-line">Valikala</span>
+          <span class="hero-line hero-accent">Sudesh Chandra</span>
+        </h1>
+        <p class="hero-pitch reveal">
+          I build <strong>production ML &amp; GenAI systems</strong> that cut costs, lift revenue, and ship with measurable ROI.
+        </p>
+        <p class="hero-subtitle reveal">
+          Data Scientist &nbsp;·&nbsp; AI/ML Engineer &nbsp;·&nbsp; Data Engineer<br />
+          <span class="hero-tags">GenAI &amp; Agentic AI · Computer Vision · NLP · MLOps</span>
+        </p>
+        <div class="hero-actions reveal">
+          <a href="#about" class="btn btn-primary" data-pac-nav="about">
+            <i class="fa-solid fa-layer-group"></i> Explore
+          </a>
+          <a href="assets/VALIKALA_SUDESH_DS_1PAGE.pdf" class="btn btn-outline site-resume" download="VALIKALA_SUDESH_DS_1PAGE.pdf" target="_blank" rel="noopener">
+            <i class="fa-solid fa-file-pdf"></i> Download Resume
+          </a>
+          <a href="mailto:valikalaisro@gmail.com?subject=Hiring%20Inquiry" class="btn btn-outline">
+            <i class="fa-solid fa-envelope"></i> Hire Me
+          </a>
+          <button type="button" class="btn btn-outline" id="heroPitchBtn">
+            <i class="fa-solid fa-bolt"></i> 60s Pitch
+          </button>
+        </div>
+        <div class="hero-trust reveal">
+          <span class="trust-label">Shipped at</span>
+          <div class="trust-logos">
+            <span>MiQ Digital</span>
+            <span>Tvarit</span>
+            <span>ISRO</span>
+            <span>VIT-AP</span>
+          </div>
+        </div>
+        <div class="hero-stats reveal">
+          <div class="stat">
+            <span class="stat-num" data-target="2">0</span><span class="stat-suffix">+</span>
+            <span class="stat-label">Years Experience</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-num" data-target="9.5">0</span>
+            <span class="stat-label">CGPA / 10.0</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-num" data-target="40">0</span><span class="stat-suffix">L+</span>
+            <span class="stat-label">Annual Savings Impact</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-num" data-target="1">0</span>
+            <span class="stat-label">IEEE Publication</span>
+          </div>
+        </div>
+        <p class="hero-pac-hint reveal">Scroll up or down — Pac-Man eats each level open</p>
+      </div>
+      <a href="#about" class="scroll-hint" data-pac-nav="about" aria-label="Scroll down">
+        <i class="fa-solid fa-chevron-down"></i>
+      </a>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section pac-section">
+      <div class="pac-curtain" aria-hidden="true"></div>
+      <div class="container pac-section-inner">
+        <header class="section-header reveal">
+          <span class="section-num">01</span>
+          <h2 class="section-title">About Me</h2>
+        </header>
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p class="lead">
+              Results-driven <strong>Data Scientist &amp; AI/ML Engineer</strong> with <strong>2+ years</strong> building production systems across advertising, manufacturing, aerospace, and healthcare.
+            </p>
+            <p>
+              I design scalable <strong>data pipelines</strong>, ship <strong>Computer Vision, NLP, and Generative-AI</strong> solutions end-to-end, and evaluate <strong>agentic AI</strong> at scale — from ground-truth frameworks and LangSmith traces to Databricks + PySpark workflows and AWS SageMaker deployment.
+            </p>
+            <p>
+              My work spans <strong>predictive maintenance (89% accuracy)</strong>, <strong>CNN defect detection (96%)</strong>, <strong>RL for mission planning (+25% accuracy)</strong>, <strong>recommendation engines (28% CTR lift)</strong>, and <strong>LLM agent evaluation (~92% judge agreement)</strong> — always with measurable business impact.
+            </p>
+            <div class="about-roles">
+              <span><i class="fa-solid fa-chart-line"></i> Data Science</span>
+              <span><i class="fa-solid fa-brain"></i> AI / ML Engineering</span>
+              <span><i class="fa-solid fa-database"></i> Data Engineering</span>
+              <span><i class="fa-solid fa-robot"></i> GenAI &amp; Agents</span>
+              <span><i class="fa-solid fa-eye"></i> Computer Vision</span>
+              <span><i class="fa-solid fa-comments"></i> Conversational AI</span>
+            </div>
+          </div>
+          <div class="about-cards reveal">
+            <div class="info-card">
+              <i class="fa-solid fa-location-dot"></i>
+              <div>
+                <span class="info-label">Location</span>
+                <span>Amaravati, India · Bengaluru</span>
+              </div>
+            </div>
+            <div class="info-card">
+              <i class="fa-solid fa-graduation-cap"></i>
+              <div>
+                <span class="info-label">Education</span>
+                <span>VIT-AP · B.Tech CSE (AIML)</span>
+              </div>
+            </div>
+            <div class="info-card">
+              <i class="fa-solid fa-certificate"></i>
+              <div>
+                <span class="info-label">Certifications</span>
+                <span>AWS CCP · Azure AI-102</span>
+              </div>
+            </div>
+            <div class="info-card">
+              <i class="fa-solid fa-users"></i>
+              <div>
+                <span class="info-label">Leadership</span>
+                <span>GDG PR Lead · Stanford Mentor</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tech marquee -->
+    <div class="tech-marquee-wrap" aria-hidden="true">
+      <div class="tech-marquee">
+        <span>Python</span><span>PyTorch</span><span>LangChain</span><span>Databricks</span><span>AWS</span><span>Azure AI</span><span>XGBoost</span><span>RAG</span><span>Computer Vision</span><span>MLflow</span><span>SQL</span><span>GenAI Agents</span>
+        <span>Python</span><span>PyTorch</span><span>LangChain</span><span>Databricks</span><span>AWS</span><span>Azure AI</span><span>XGBoost</span><span>RAG</span><span>Computer Vision</span><span>MLflow</span><span>SQL</span><span>GenAI Agents</span>
+      </div>
+    </div>
+
+    <!-- WHY ME (startup / recruiter pitch) -->
+    <section id="value" class="section section-alt">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-num">★</span>
+          <h2 class="section-title">Why Teams Hire Me</h2>
+          <p class="section-subtitle">Built for startups, scale-ups &amp; data-driven product teams</p>
+        </header>
+        <div class="value-grid">
+          <article class="value-card reveal">
+            <div class="value-icon"><i class="fa-solid fa-rocket"></i></div>
+            <h3>Ship to Production</h3>
+            <p>End-to-end delivery — ETL, modeling, deployment on <strong>SageMaker</strong>, <strong>Docker APIs</strong>, and <strong>agent eval harnesses</strong> — not just notebooks.</p>
+          </article>
+          <article class="value-card reveal">
+            <div class="value-icon"><i class="fa-solid fa-chart-line"></i></div>
+            <h3>Business-First Metrics</h3>
+            <p><strong>15% cost cuts</strong>, <strong>28% CTR lift</strong>, <strong>35% faster releases</strong>, <strong>₹40L+ savings</strong> — I tie models to P&amp;L and product KPIs.</p>
+          </article>
+          <article class="value-card reveal">
+            <div class="value-icon"><i class="fa-solid fa-brain"></i></div>
+            <h3>Modern AI Stack</h3>
+            <p><strong>GenAI agents</strong>, RAG, LLM-as-judge, CNN/CV, RL, and classic ML — plus <strong>AWS CCP</strong> &amp; <strong>Azure AI-102</strong> certified.</p>
+          </article>
+          <article class="value-card reveal">
+            <div class="value-icon"><i class="fa-solid fa-users"></i></div>
+            <h3>Lead &amp; Communicate</h3>
+            <p><strong>GDG PR Lead (500+)</strong>, <strong>Stanford mentor</strong>, IEEE author — I explain complex ML clearly to engineers &amp; executives.</p>
+          </article>
+        </div>
+        <div class="hire-banner reveal">
+          <div class="hire-banner-text">
+            <strong>Available June 2026</strong> · Open to full-time &amp; intern-to-hire · Bengaluru · Remote
+          </div>
+          <div class="hire-banner-actions">
+            <a href="assets/VALIKALA_SUDESH_DS_1PAGE.pdf" class="btn btn-primary site-resume" download="VALIKALA_SUDESH_DS_1PAGE.pdf" target="_blank" rel="noopener">
+              <i class="fa-solid fa-file-pdf"></i> Download Resume
+            </a>
+            <button type="button" class="btn btn-outline" id="copyEmailBanner">
+              <i class="fa-solid fa-copy"></i> Copy Email
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section section-alt pac-section">
+      <div class="pac-curtain" aria-hidden="true"></div>
+      <div class="container pac-section-inner">
+        <header class="section-header reveal">
+          <span class="section-num">02</span>
+          <h2 class="section-title">Experience</h2>
+        </header>
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-marker"><i class="fa-solid fa-briefcase"></i></div>
+            <div class="timeline-content">
+              <div class="timeline-meta">
+                <time>Jan 2026 — Present</time>
+                <span class="badge">Current</span>
+              </div>
+              <h3>MiQ Digital</h3>
+              <p class="timeline-role">PDS Intern — Product Data Science · Remote, India</p>
+              <ul>
+                <li>Built ground-truth frameworks for <strong>TSA query routing</strong>, tool selection, and parameter validation using <strong>LangSmith</strong> traces — improving reliability of production data-science agents.</li>
+                <li>Engineered <strong>Databricks + PySpark</strong> workflows for large-scale preprocessing, deduplication, and campaign analytics across <strong>DSP/RTB</strong> programmatic advertising.</li>
+                <li>Drove campaign performance analysis, agent evaluation metrics, and cross-functional technical reviews with product and engineering stakeholders.</li>
+              </ul>
+              <div class="tech-tags">
+                <span>LangSmith</span><span>LangGraph</span><span>Databricks</span><span>PySpark</span><span>GenAI Eval</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker"><i class="fa-solid fa-industry"></i></div>
+            <div class="timeline-content">
+              <div class="timeline-meta"><time>May 2025 — Jul 2025</time></div>
+              <h3>Tvarit GmbH</h3>
+              <p class="timeline-role">Data Scientist Intern — Data Science &amp; Analytics · Remote</p>
+              <ul>
+                <li>Deployed <strong>XGBoost / Random Forest</strong> predictive maintenance models (<strong>89% accuracy</strong>) on <strong>AWS SageMaker</strong> with <strong>MLflow</strong> — cutting release cycle <strong>35%</strong>.</li>
+                <li>Designed time-series regression pipelines reducing operational costs <strong>15%</strong> across manufacturing operations.</li>
+                <li>Productionized <strong>CNN</strong> defect-detection QC pipeline at <strong>96% accuracy</strong>, eliminating manual inspection bottlenecks.</li>
+              </ul>
+              <div class="tech-tags">
+                <span>XGBoost</span><span>SageMaker</span><span>MLflow</span><span>CNN</span><span>PyTorch</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker"><i class="fa-solid fa-rocket"></i></div>
+            <div class="timeline-content">
+              <div class="timeline-meta"><time>Dec 2024 — Jan 2025</time></div>
+              <h3>ISRO SHAR SDSC</h3>
+              <p class="timeline-role">Data Science Research Intern — Research Division · Sriharikota</p>
+              <ul>
+                <li>Developed <strong>reinforcement learning</strong> decision models with <strong>25% accuracy gain</strong> and trajectory optimization cutting compute time <strong>40%</strong>.</li>
+                <li>Built <strong>transformer-based NLP</strong> pipelines over <strong>50,000+ research papers</strong>, reducing literature review time <strong>70%</strong>.</li>
+                <li>Delivered Plotly/Matplotlib dashboards and statistical reports for senior scientists enabling data-driven mission planning.</li>
+              </ul>
+              <div class="tech-tags">
+                <span>RL</span><span>Transformers</span><span>NLP</span><span>Plotly</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker"><i class="fa-solid fa-code"></i></div>
+            <div class="timeline-content">
+              <div class="timeline-meta"><time>Jan 2024 — Mar 2024</time></div>
+              <h3>Intraintech–SkillCepha</h3>
+              <p class="timeline-role">Data Scientist Intern — ML Engineering · India</p>
+              <ul>
+                <li>Architected collaborative-filtering recommendation engine (<strong>28% CTR lift</strong>) serving <strong>1M+ interactions/hour</strong> with low-latency inference.</li>
+                <li>Automated feature-engineering <strong>ETL</strong> cutting training time <strong>50%</strong>; validated via <strong>NDCG</strong> and precision@K before production rollout.</li>
+                <li>Deployed models as scalable <strong>REST APIs with Docker</strong>, reducing engineering handoff time <strong>40%</strong>.</li>
+              </ul>
+              <div class="tech-tags">
+                <span>Collaborative Filtering</span><span>ETL</span><span>Docker</span><span>REST API</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section pac-section">
+      <div class="pac-curtain" aria-hidden="true"></div>
+      <div class="container pac-section-inner">
+        <header class="section-header reveal">
+          <span class="section-num">03</span>
+          <h2 class="section-title">Featured Projects</h2>
+        </header>
+        <div class="projects-grid">
+          <article class="project-card reveal featured">
+            <div class="project-icon"><i class="fa-solid fa-stethoscope"></i></div>
+            <div class="project-body">
+              <span class="project-domain">Healthcare</span>
+              <h3>PCOS Detection — Medical AI</h3>
+              <p>CNN ultrasound classifier for early PCOS screening at <strong>96% accuracy</strong> and <strong>0.94 F1</strong> on 3,000+ images. ResNet/EfficientNet transfer learning with <strong>LIME/SHAP</strong> heatmaps for clinician-ready explainability.</p>
+              <div class="project-metrics">
+                <span><i class="fa-solid fa-bullseye"></i> 96% Acc</span>
+                <span><i class="fa-solid fa-chart-simple"></i> 0.94 F1</span>
+                <span><i class="fa-solid fa-image"></i> 3K+ Images</span>
+              </div>
+              <div class="tech-tags">
+                <span>PyTorch</span><span>ResNet</span><span>EfficientNet</span><span>LIME</span><span>SHAP</span><span>DICOM</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-icon"><i class="fa-solid fa-robot"></i></div>
+            <div class="project-body">
+              <span class="project-domain">AdTech · GenAI</span>
+              <h3>TSA Agent Evaluation Framework</h3>
+              <p>Production harness verifying agent routing, tool selection, and parameters. <strong>100%</strong> rule-based precision on 335 queries; <strong>~92%</strong> Qwen LLM-judge agreement via LangSmith trace validation.</p>
+              <div class="project-metrics">
+                <span><i class="fa-solid fa-check-double"></i> 100% Rules</span>
+                <span><i class="fa-solid fa-scale-balanced"></i> ~92% Judge</span>
+              </div>
+              <div class="tech-tags">
+                <span>LangSmith</span><span>LangGraph</span><span>Qwen</span><span>LLM-as-Judge</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-icon"><i class="fa-solid fa-mountain"></i></div>
+            <div class="project-body">
+              <span class="project-domain">Climate · Geospatial</span>
+              <h3>Landslide Hazard Mapping</h3>
+              <p><strong>Transformer-UNet</strong> on NASA/Beijing satellite imagery (<strong>98% accuracy</strong>) with geospatial ETL and custom loss for automated risk-tier disaster early warning. Estimated <strong>60%</strong> survey cost reduction.</p>
+              <div class="project-metrics">
+                <span><i class="fa-solid fa-satellite"></i> 98% Acc</span>
+                <span><i class="fa-solid fa-map"></i> Geospatial</span>
+              </div>
+              <div class="tech-tags">
+                <span>Transformer-UNet</span><span>UNet++</span><span>PyTorch</span><span>IoU</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-icon"><i class="fa-solid fa-book-open"></i></div>
+            <div class="project-body">
+              <span class="project-domain">Research · IEEE</span>
+              <h3>DA2C — Distributional RL</h3>
+              <p>Distributional A2C improving task completion <strong>35%</strong> and policy stability <strong>28%</strong> vs A2C/PPO/DQN. Published at <strong>IEEE ICITEE 2025</strong>.</p>
+              <a href="https://ieeexplore.ieee.org/document/11338385" target="_blank" rel="noopener" class="project-link">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i> IEEE Xplore
+              </a>
+              <div class="tech-tags">
+                <span>PyTorch</span><span>RL</span><span>Bayesian HPO</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-icon"><i class="fa-solid fa-magnifying-glass"></i></div>
+            <div class="project-body">
+              <span class="project-domain">Enterprise NLP</span>
+              <h3>Intelligent Semantic Search</h3>
+              <p>Hybrid retrieval: BM25, TF-IDF, FAISS, DPR with SBERT/ColBERT re-ranking — <strong>25% relevance lift</strong>, <strong>18% nDCG</strong> improvement. NER + query disambiguation cut irrelevant results <strong>20%</strong>.</p>
+              <div class="tech-tags">
+                <span>FAISS</span><span>RAG</span><span>SBERT</span><span>NER</span><span>REST API</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-icon"><i class="fa-solid fa-cloud"></i></div>
+            <div class="project-body">
+              <h3>Enterprise Data Pipelines</h3>
+              <p>End-to-end ETL/ELT on Databricks + PySpark: ingestion, deduplication, validation, and forecasting dashboards — supporting manufacturing cost analytics and large-scale NLP extraction workflows.</p>
+              <div class="tech-tags">
+                <span>Databricks</span><span>PySpark</span><span>Airflow</span><span>Tableau</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section section-alt pac-section">
+      <div class="pac-curtain" aria-hidden="true"></div>
+      <div class="container pac-section-inner">
+        <header class="section-header reveal">
+          <span class="section-num">04</span>
+          <h2 class="section-title">Technical Skills</h2>
+        </header>
+        <div class="skills-grid reveal">
+          <div class="skill-category">
+            <h3><i class="fa-solid fa-code"></i> Programming</h3>
+            <div class="skill-chips">
+              <span>Python</span><span>SQL</span><span>R</span>
+            </div>
+          </div>
+          <div class="skill-category">
+            <h3><i class="fa-solid fa-chart-line"></i> Statistics &amp; Analytics</h3>
+            <div class="skill-chips">
+              <span>Statistics</span><span>Probability</span><span>Data Analysis</span>
+              <span>Exploratory Data Analysis (EDA)</span><span>Predictive Analytics</span>
+              <span>Experimental Design</span><span>A/B Testing</span><span>Hypothesis Testing</span>
+              <span>Causal Inference</span>
+            </div>
+          </div>
+          <div class="skill-category">
+            <h3><i class="fa-solid fa-brain"></i> Machine Learning</h3>
+            <div class="skill-chips">
+              <span>Machine Learning</span><span>Deep Learning</span><span>Feature Engineering</span>
+              <span>Model Development</span><span>Model Evaluation</span><span>Time Series Forecasting</span>
+              <span>Recommendation Systems</span><span>Anomaly Detection</span>
+            </div>
+          </div>
+          <div class="skill-category">
+            <h3><i class="fa-solid fa-wand-magic-sparkles"></i> Generative AI</h3>
+            <div class="skill-chips">
+              <span>Large Language Models (LLMs)</span><span>Generative AI</span>
+              <span>Retrieval-Augmented Generation (RAG)</span><span>Prompt Engineering</span>
+              <span>AI Evaluation</span><span>Agentic AI</span><span>LLM Orchestration</span>
+            </div>
+          </div>
+          <div class="skill-category">
+            <h3><i class="fa-solid fa-language"></i> Natural Language Processing</h3>
+            <div class="skill-chips">
+              <span>Natural Language Processing (NLP)</span><span>Information Retrieval</span>
+              <span>Semantic Search</span><span>Text Analytics</span>
+            </div>
+          </div>
+          <div class="skill-category">
+            <h3><i class="fa-solid fa-eye"></i> Computer Vision</h3>
+            <div class="skill-chips">
+              <span>Computer Vision</span><span>OCR</span><span>Explainable AI</span>
+            </div>
+          </div>
+          <div class="skill-category">
+            <h3><i class="fa-solid fa-gears"></i> Data Engineering</h3>
+            <div class="skill-chips">
+              <span>PySpark</span><span>Databricks</span><span>ETL Pipelines</span>
+              <span>Data Warehousing</span><span>Workflow Orchestration</span><span>Big Data Processing</span>
+            </div>
+          </div>
+          <div class="skill-category">
+            <h3><i class="fa-solid fa-cloud"></i> Cloud &amp; MLOps</h3>
+            <div class="skill-chips">
+              <span>AWS</span><span>Azure AI</span><span>GCP</span><span>MLOps</span>
+              <span>Model Deployment</span><span>MLflow</span><span>Docker</span><span>CI/CD</span>
+            </div>
+          </div>
+          <div class="skill-category">
+            <h3><i class="fa-solid fa-chart-pie"></i> Visualization &amp; BI</h3>
+            <div class="skill-chips">
+              <span>Tableau</span><span>Power BI</span><span>Data Visualization</span>
+              <span>Dashboarding</span><span>Business Intelligence</span>
+            </div>
+          </div>
+          <div class="skill-category">
+            <h3><i class="fa-solid fa-database"></i> Databases</h3>
+            <div class="skill-chips">
+              <span>SQL Databases</span><span>NoSQL Databases</span><span>Vector Databases</span>
+            </div>
+          </div>
+          <div class="skill-category">
+            <h3><i class="fa-solid fa-briefcase"></i> Business &amp; Product Analytics</h3>
+            <div class="skill-chips">
+              <span>Product Analytics</span><span>Business Analytics</span><span>KPI Analysis</span>
+              <span>Customer Analytics</span><span>Segmentation</span><span>Forecasting</span>
+              <span>Stakeholder Management</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION & ACHIEVEMENTS -->
+    <section id="education" class="section pac-section">
+      <div class="pac-curtain" aria-hidden="true"></div>
+      <div class="container pac-section-inner">
+        <header class="section-header reveal">
+          <span class="section-num">05</span>
+          <h2 class="section-title">Education &amp; Achievements</h2>
+        </header>
+        <div class="edu-achieve-grid">
+          <div class="edu-card reveal">
+            <div class="edu-icon"><i class="fa-solid fa-university"></i></div>
+            <h3>Vellore Institute of Technology — Andhra Pradesh</h3>
+            <p class="edu-degree">B.Tech in Computer Science and Engineering</p>
+            <p class="edu-detail"><strong>CGPA:</strong> 9.50 / 10.0 &nbsp;·&nbsp; <strong>Expected:</strong> June 2026</p>
+            <p class="edu-spec"><strong>Specialization:</strong> Artificial Intelligence and Machine Learning</p>
+            <p class="edu-coursework">
+              Machine Learning · Deep Learning · Computer Vision · Digital Image Processing · NLP · Cloud Computing · Statistics &amp; Probability · Linear Algebra · Optimization · Reinforcement Learning
+            </p>
+          </div>
+          <div class="achieve-list reveal">
+            <div class="achieve-item">
+              <i class="fa-brands fa-aws"></i>
+              <div>
+                <strong>AWS Certified Cloud Practitioner</strong>
+                <span>Amazon Web Services</span>
+              </div>
+            </div>
+            <div class="achieve-item">
+              <i class="fa-brands fa-microsoft"></i>
+              <div>
+                <strong>Microsoft Azure AI Engineer Associate (AI-102)</strong>
+                <span>Microsoft Certified</span>
+              </div>
+            </div>
+            <div class="achieve-item">
+              <i class="fa-solid fa-file-lines"></i>
+              <div>
+                <strong>IEEE ICITEE 2025 — Peer-Reviewed Publication</strong>
+                <span>Improving Dynamic Task Performance with Distributional RL</span>
+              </div>
+            </div>
+            <div class="achieve-item">
+              <i class="fa-solid fa-trophy"></i>
+              <div>
+                <strong>Merit Award — Top 10 Students</strong>
+                <span>2 consecutive years of academic excellence</span>
+              </div>
+            </div>
+            <div class="achieve-item">
+              <i class="fa-solid fa-rocket"></i>
+              <div>
+                <strong>V Launch Pad — Second Runner-Up</strong>
+                <span>Innovation &amp; entrepreneurship competition</span>
+              </div>
+            </div>
+            <div class="achieve-item">
+              <i class="fa-brands fa-google"></i>
+              <div>
+                <strong>Google Developer Groups VIT-AP — PR Lead</strong>
+                <span>500+ member developer community (Nov 2024 — Present)</span>
+              </div>
+            </div>
+            <div class="achieve-item">
+              <i class="fa-solid fa-chalkboard-user"></i>
+              <div>
+                <strong>Stanford Technical Mentor</strong>
+                <span>10+ students globally · 85% project completion rate</span>
+              </div>
+            </div>
+            <div class="achieve-item">
+              <i class="fa-solid fa-indian-rupee-sign"></i>
+              <div>
+                <strong>Business Impact — &gt;40 Lakh Annual Savings</strong>
+                <span>Automation &amp; optimization across internships</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section section-contact pac-section pac-section--dark">
+      <div class="pac-curtain" aria-hidden="true"></div>
+      <div class="container pac-section-inner">
+        <header class="section-header reveal">
+          <span class="section-num">06</span>
+          <h2 class="section-title">Let's Connect</h2>
+        </header>
+        <div class="contact-grid reveal">
+          <p class="contact-lead">
+            Building a data or AI product? Let's talk — I respond within <strong>24 hours</strong>.
+          </p>
+          <div class="contact-roles">
+            <span><i class="fa-solid fa-check"></i> Data Scientist</span>
+            <span><i class="fa-solid fa-check"></i> ML Engineer</span>
+            <span><i class="fa-solid fa-check"></i> GenAI / Agent Engineer</span>
+            <span><i class="fa-solid fa-check"></i> Data Engineer</span>
+          </div>
+          <div class="contact-links">
+            <a href="mailto:valikalaisro@gmail.com" class="contact-card">
+              <i class="fa-solid fa-envelope"></i>
+              <div class="contact-card-text">
+                <span class="contact-label">Email</span>
+                <span class="contact-value">valikalaisro@gmail.com</span>
+              </div>
+            </a>
+            <a href="tel:+919558529255" class="contact-card">
+              <i class="fa-solid fa-phone"></i>
+              <div class="contact-card-text">
+                <span class="contact-label">Phone</span>
+                <span class="contact-value">+91 95585 29255</span>
+              </div>
+            </a>
+            <a href="https://linkedin.com/in/vsudeshchandra" target="_blank" rel="noopener" class="contact-card" title="linkedin.com/in/vsudeshchandra">
+              <i class="fa-brands fa-linkedin-in"></i>
+              <div class="contact-card-text">
+                <span class="contact-label">LinkedIn</span>
+                <span class="contact-value">/in/vsudeshchandra</span>
+              </div>
+            </a>
+            <a href="assets/VALIKALA_SUDESH_DS_1PAGE.pdf" class="contact-card site-resume" download="VALIKALA_SUDESH_DS_1PAGE.pdf" target="_blank" rel="noopener">
+              <i class="fa-solid fa-file-pdf"></i>
+              <div class="contact-card-text">
+                <span class="contact-label">Resume</span>
+                <span class="contact-value">Download PDF</span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> Valikala Sudesh Chandra. Crafted with precision.</p>
+    <a href="#home" class="back-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></a>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/pacman.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/extras.js"></script>
+</body>
+</html>
