@@ -41,4 +41,8 @@ portfolio-website/
 
 ## Deploy
 
-Upload the `portfolio-website` folder to GitHub Pages, Netlify, or Vercel as a static site.
+## Deploy (public link)
+
+See **[DEPLOY.md](./DEPLOY.md)** — run `./deploy-github-pages.sh` after `gh auth login`.
+
+Live URL: `https://YOUR_USERNAME.github.io/portfolio/`
