@@ -6,11 +6,11 @@
 
   const cfg = window.SITE_CONFIG || {};
   const EMAIL = "valikalaisro@gmail.com";
-  const RESUME_PDF = cfg.RESUME_PDF || "assets/VALIKALA_SUDESH_DS_1PAGE.pdf";
+  const RESUME_PDF = cfg.RESUME_PDF || "assets/VALIKALA_SUDESH_DS.pdf";
 
   document.querySelectorAll(".site-resume").forEach((el) => {
     el.href = RESUME_PDF;
-    el.setAttribute("download", "VALIKALA_SUDESH_DS_1PAGE.pdf");
+    el.setAttribute("download", "VALIKALA_SUDESH_DS.pdf");
   });
   const LEVELS = ["about", "experience", "projects", "skills", "education", "contact"];
 

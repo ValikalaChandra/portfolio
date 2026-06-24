@@ -4,7 +4,7 @@ A professional monochrome portfolio synthesizing content from all resume variant
 
 ## Resume PDF
 
-Uses `VALIKALA_SUDESH_DS_1PAGE.pdf` in `assets/` (copied from your LaTeX build).
+Uses `VALIKALA_SUDESH_DS.pdf` in `assets/` (copied from your LaTeX build).
 
 After recompiling the `.tex` file:
 
